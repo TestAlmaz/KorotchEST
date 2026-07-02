@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - Корочки.есть</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-page">
+        <div class="form-card register-card">
+            <h1>Регистрация</h1>
+            
+            <form action="index.html" method="get">
+                <div class="form-group">
+                    <label for="login">Логин *</label>
+                    <input type="text" id="login" name="login" required placeholder="Латиница и цифры, минимум 6 символов">
+                    <small>Только латинские буквы и цифры, минимум 6 символов</small>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Пароль *</label>
+                    <input type="password" id="password" name="password" required placeholder="Минимум 8 символов">
+                    <small>Минимум 8 символов</small>
+                </div>
+                
+                <div class="form-group">
+                    <label for="name">ФИО *</label>
+                    <input type="text" id="name" name="name" required placeholder="Иванов Иван Иванович">
+                    <small>Только кириллица и пробелы</small>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Телефон *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="8(XXX)XXX-XX-XX">
+                    <small>Формат: 8(XXX)XXX-XX-XX</small>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                </div>
+                
+                <button type="submit" class="btn-submit">Зарегистрироваться</button>
+            </form>
+            
+            <a href="index.html" class="btn-back">Уже зарегистрированы? Войти</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель администратора - Корочки.есть</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">Корочки.есть</a>
+            <nav class="nav">
+                
+                <a href="index.html" class="nav-link logout-link">Выход</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Панель администратора</h1>
+            <div class="admin-info">
+                Администратор: <strong>Admin</strong>
+            </div>
+        </div>
+
+        <div class="table-wrapper">
+            <table class="apps-table">
+                <thead>
+                    <tr>
+                        <th>№</th>
+                        <th>Пользователь</th>
+                        <th>Название курса</th>
+                        <th>Дата начала</th>
+                        <th>Оплата</th>
+                        <th>Статус</th>
+                        <th>Дата создания</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Иванов И.И.</td>
+                        <td><strong>Веб-разработчик</strong></td>
+                        <td>15.07.2026</td>
+                        <td>Картой</td>
+                        <td>
+                            <select class="status-select">
+                                <option value="pending" selected>На рассмотрении</option>
+                                <option value="active">В процессе</option>
+                                <option value="done">Завершена</option>
+                            </select>
+                        </td>
+                        <td>02.07.2026</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Петров А.С.</td>
+                        <td><strong>Дизайнер интерфейсов</strong></td>
+                        <td>01.08.2026</td>
+                        <td>По телефону</td>
+                        <td>
+                            <select class="status-select">
+                                <option value="pending">На рассмотрении</option>
+                                <option value="active" selected>В процессе</option>
+                                <option value="done">Завершена</option>
+                            </select>
+                        </td>
+                        <td>01.07.2026</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Сидорова М.В.</td>
+                        <td><strong>Менеджер проектов</strong></td>
+                        <td>10.06.2026</td>
+                        <td>Картой</td>
+                        <td>
+                            <select class="status-select">
+                                <option value="pending">На рассмотрении</option>
+                                <option value="active">В процессе</option>
+                                <option value="done" selected>Завершена</option>
+                            </select>
+                        </td>
+                        <td>15.06.2026</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Козлов Д.А.</td>
+                        <td><strong>Аналитик данных</strong></td>
+                        <td>20.08.2026</td>
+                        <td>Картой</td>
+                        <td>
+                            <select class="status-select">
+                                <option value="pending" selected>На рассмотрении</option>
+                                <option value="active">В процессе</option>
+                                <option value="done">Завершена</option>
+                            </select>
+                        </td>
+                        <td>03.07.2026</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Корочки.есть — Портал дополнительного образования</p>
+    </footer>
+</body>
+</html>

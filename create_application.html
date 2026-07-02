@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создать заявку - Корочки.есть</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">Корочки.есть</a>
+            <nav class="nav">
+                <a href="applications.html" class="nav-link">Мои заявки</a>
+                <a href="create_application.html" class="nav-link active">Создать заявку</a>
+                <a href="index.html" class="nav-link logout-link">Выход</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="form-card">
+            <h1>Создание заявки на обучение</h1>
+            
+            <form action="applications.html" method="get">
+                <div class="form-group">
+                    <label for="course">Наименование курса *</label>
+                    <input type="text" id="course" name="course" required placeholder="Введите название курса">
+                </div>
+                
+                <div class="form-group">
+                    <label for="date">Желаемая дата начала обучения *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Способ оплаты *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="payment" value="card" required>
+                            <span class="radio-custom"></span>
+                            Картой
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="payment" value="phone">
+                            <span class="radio-custom"></span>
+                            По номеру телефона
+                        </label>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn-submit">Отправить заявку</button>
+            </form>
+            
+            <a href="applications.html" class="btn-back">Вернуться к заявкам</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Корочки.есть — Портал дополнительного образования</p>
+    </footer>
+</body>
+</html>
